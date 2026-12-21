@@ -190,3 +190,9 @@ The manifest is the evidence boundary: the actual `0.32.9` Ollama observation is
 ## Shared-instruction mirror
 
 This public repository follows a sanitized mirror of the project's shared engineering requirements in [AGENTS.md](AGENTS.md). Machine-specific locations, private infrastructure, private vocabulary, and credentials are deliberately excluded.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
